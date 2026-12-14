@@ -1,6 +1,6 @@
 # MusixLab · Documento maestro
 
-**Revisión documental:** 1.2 · **Fecha de referencia:** 14 de diciembre de 2026  
+**Revisión documental:** 1.3 · **Fecha de referencia:** 14 de diciembre de 2026  
 **Ámbito:** dirección general del laboratorio. Este documento distingue acuerdos, estado confirmado por el usuario, propuestas y tareas pendientes.
 
 ## 1. Propósito y criterios pedagógicos
@@ -44,7 +44,7 @@ Nombres castellanos de las notas; cifrado americano para acordes; números roman
 
 | Aplicación | Versión confirmada | Estado al 14/12/2026 |
 |---|---|---|
-| MusixLab (portal) | 1.2 | Publicado, operativo e instalado en Dock de Mac e iPhone |
+| MusixLab (portal) | 1.3 | Estable; publicado y verificado por Eduardo en Mac e iPhone |
 | Fifther | 2.0 | Operativo; pruebas satisfactorias en Mac e iPhone |
 | FretTrainer | No registrada | Operativo; mejoras de evaluación verificadas por el usuario |
 | Flowline | 0.2.3 Beta | Publicada y probada satisfactoriamente según Eduardo |
@@ -53,7 +53,11 @@ Nombres castellanos de las notas; cifrado americano para acordes; números roman
 
 ### 4.1. Portal MusixLab
 
-Punto central de acceso a las aplicaciones. Conservar su identidad visual y su instalación como aplicación independiente. El usuario confirma su funcionamiento en Mac e iPhone. Cada incorporación futura deberá incluir acceso, icono, descripción y comprobación de enlaces y comportamiento móvil. No se ha auditado el código del portal en esta sesión.
+Punto central de acceso a las aplicaciones. Conservar su identidad visual y su instalación como aplicación independiente. El usuario confirma su funcionamiento en Mac e iPhone. Cada incorporación futura deberá incluir acceso, icono, descripción y comprobación de enlaces y comportamiento móvil. La versión 1.3 incorpora cuatro tarjetas: Fifther, FretTrainer y Flowline con acceso, y ChordPath con icono y distintivo «En desarrollo», sin enlace. Dos columnas en Mac y una en móvil. El mapa interválico permanece en la hoja de ruta.
+
+**Control de calidad (14/12/2026):** Eduardo confirma publicación, visualización en navegador del Mac, actualización de la aplicación del Dock sin reinstalación, funcionamiento en iPhone, acceso a las tres aplicaciones y última prueba en modo avión. Se declara estable la versión 1.3. Estas comprobaciones son comunicadas por el usuario, no una auditoría independiente del código ni de cada service worker.
+
+**Mejoras estéticas opcionales:** integrar el fondo blanco del logotipo en la cabecera marfil, revisar tamaño del icono de ChordPath, contraste del de FretTrainer y altura de la cabecera. No bloquean la versión estable.
 
 ### 4.2. Fifther
 
@@ -77,7 +81,7 @@ Complementariedad: FretTrainer responde a «¿qué nota estoy tocando?»; Fifthe
 
 ### 4.5. Flowline
 
-Laboratorio de continuidad melódica e improvisación, antes Conecta las notas. Lema: «La armonía cambia. La melodía fluye». Principio: «Destinos fijos, caminos variables». Versión 0.2.3 Beta publicada y probada según Eduardo; pruebas específicas de instalación y modo avión no documentadas. Destinos por grado y clase de nota, registro variable; ascenso hasta cuerda aguda y descenso dentro del sector; extensión de un traste a cada lado; enlace por movimiento conjunto; ritmo y repeticiones configurables. Ejemplo: B♭7 → Cmaj7. Se conserva la URL anterior.
+Laboratorio de continuidad melódica e improvisación, antes Conecta las notas. Lema: «La armonía cambia. La melodía fluye». Principio: «Destinos fijos, caminos variables». Versión 0.2.3 Beta publicada y probada según Eduardo; acceso desde el portal y prueba final en modo avión confirmados por Eduardo; instalación independiente y cobertura offline completa no documentadas. Destinos por grado y clase de nota, registro variable; ascenso hasta cuerda aguda y descenso dentro del sector; extensión de un traste a cada lado; enlace por movimiento conjunto; ritmo y repeticiones configurables. Ejemplo: B♭7 → Cmaj7. Se conserva la URL anterior.
 
 ### 4.6. ChordPath
 
@@ -91,14 +95,14 @@ Acuerdos: aplicaciones PWA con HTML, CSS y JavaScript; publicación mediante Git
 
 | Aplicación | Repositorio GitHub | URL GitHub Pages |
 |---|---|---|
-| MusixLab | https://github.com/edugogo66-arch/musixlab | https://edugogo66-arch.github.io/musixlab/ (por verificar) |
+| MusixLab | https://github.com/edugogo66-arch/musixlab | https://edugogo66-arch.github.io/musixlab/ |
 | Fifther | https://github.com/edugogo66-arch/fifther | https://edugogo66-arch.github.io/fifther/ |
 | FretTrainer | https://github.com/edugogo66-arch/frettrainer | https://edugogo66-arch.github.io/frettrainer/ |
 | Flowline | https://github.com/edugogo66-arch/conecta-las-notas (por verificar) | https://edugogo66-arch.github.io/conecta-las-notas/ |
 | ChordPath | No documentado | No publicada |
 | Mapa interválico | No creado o no documentado | No publicada |
 
-Direcciones de Fifther, FretTrainer y repositorio del portal recuperadas del HTML original. URL del portal y repositorio de Flowline inferidos, pendientes de verificar. No se ha modificado GitHub. Pendiente inventariar ramas y configuración de publicación.
+Direcciones de Fifther, FretTrainer y repositorio del portal recuperadas del HTML original. Portal publicado y comprobado por Eduardo; repositorio de Flowline inferido, pendiente de verificar. No se ha modificado GitHub desde esta sesión. Pendiente inventariar ramas y configuración de publicación.
 
 ## 6. Versionado, pruebas y mantenimiento
 
@@ -120,20 +124,20 @@ No considerar una función implementada por el mero hecho de haberla diseñado. 
 
 Un chat por aplicación. Dirección general centraliza identidad, teoría, normas técnicas, portal, documentación, versiones y hoja de ruta. Chats existentes: Fifther, FretTrainer, Flowline y ChordPath. Este chat es «00 · MusixLab – Dirección general». Crear un chat específico para el mapa interválico cuando comience su desarrollo; numeración 01/02/03 propuesta, no requisito técnico.
 
-Este archivo `MUSIXLAB.md` será la referencia de continuidad. Propuesta: conservarlo en la raíz del repositorio general o junto a la documentación principal del portal, una vez identificada su estructura real. No es imprescindible dividirlo todavía. Si crece, separar `DESIGN.md`, `CHANGELOG.md` y `ROADMAP.md`; `README.md` para la presentación pública. Estas ubicaciones son propuestas, no archivos ya creados en GitHub.
+Este archivo `MUSIXLAB.md` es la referencia de continuidad. Mantener una sola copia vigente en las fuentes del proyecto y una copia idéntica en la raíz del repositorio general; conservar el historial en GitHub. La revisión documental es independiente de la versión del portal. No es imprescindible dividirlo todavía. Si crece, separar `DESIGN.md`, `CHANGELOG.md` y `ROADMAP.md`; `README.md` para la presentación pública. Estas ubicaciones son propuestas, no archivos ya creados en GitHub.
 
-Después de cada avance importante, actualizar la revisión documental, fecha, versiones, funciones comprobadas, tareas pendientes, decisiones y punto de recuperación. Incorporar las novedades procedentes de los chats particulares. En cada nueva sesión, utilizar la copia vigente del documento y contrastarla con el estado del código cuando sea necesario. La actualización requiere una intervención en una sesión o una edición explícita del archivo; no se realiza automáticamente entre chats.
+Después de cada avance importante, actualizar la revisión documental, fecha, versiones, funciones comprobadas, tareas pendientes, decisiones y punto de recuperación. Incorporar las novedades procedentes de los chats particulares. En cada nueva sesión, utilizar la copia vigente del documento y contrastarla con el estado del código cuando sea necesario. La actualización requiere una intervención en una sesión o una edición explícita del archivo; no se realiza automáticamente entre chats. Al cerrar un avance importante, solicitar en el chat correspondiente un informe de cierre para dirección general y trasladarlo a este chat. Las instrucciones generales contienen principios permanentes; este documento contiene el estado cambiante.
 
 ## 8. Hoja de ruta general
 
 | Línea | Prioridad propuesta | Resultado esperado | Estado |
 |---|---|---|---|
-| Publicar portal 1.3 y probar Mac/iPhone, caché y modo avión | Alta | Cuatro tarjetas y enlaces correctos | Paquete preparado, pendiente de publicación |
+| Publicar portal 1.3 y probar Mac/iPhone, caché y modo avión | Alta | Cuatro tarjetas y enlaces correctos | Completado; estable |
 | ChordPath | Alta | Primer prototipo | En diseño |
 | Flowline | Mantenimiento | Consolidar beta | Publicada |
 | Inventario GitHub, URLs y versiones | Alta | Registro verificable de publicación | Pendiente |
 | Inventario de iconos y logotipos | Alta | Referencias gráficas reutilizables | Pendiente |
-| Consolidar documentación y mantenimiento del portal | Alta | Documento maestro accesible y enlaces comprobados | Documento creado localmente; publicación pendiente |
+| Consolidar documentación y mantenimiento del portal | Alta | Documento maestro accesible y enlaces comprobados | Rev. 1.3 preparada; sustitución en fuentes y GitHub pendiente |
 | Definir mapa interválico | Alta | Especificación pedagógica, musical, visual y funcional | Conceptualización |
 | Fifther: optimización visual | Por acordar | Mejor legibilidad y usabilidad | Pendiente |
 | Fifther: canciones de referencia | Por acordar | Vincular progresiones con repertorio | Pendiente |
@@ -162,6 +166,8 @@ El orden de las seis mejoras de Fifther recoge la secuencia propuesta en direcci
 | D011 | Documentación modular y ubicación en repositorio general | Propuesta |
 | D013 | Portal 1.3: cuatro tarjetas, dos columnas en Mac y una en móvil; ChordPath sin enlace | Adoptada |
 | D014 | Flowline conserva URL histórica | Adoptada |
+| D015 | Portal 1.3 declarado estable tras pruebas del usuario | Adoptada |
+| D016 | Una copia vigente del documento maestro en fuentes y otra idéntica en GitHub | Protocolo propuesto |
 | D012 | Prioridades de la hoja de ruta y protocolo de entrega detallado | Propuesta |
 
 ## 10. Historial y punto de recuperación
@@ -170,7 +176,9 @@ El orden de las seis mejoras de Fifther recoge la secuencia propuesta en direcci
 
 **Rev. 1.2 · 14/12/2026:** Flowline 0.2.3 publicada según usuario; ChordPath en diseño; iconos recibidos. Portal 1.3 preparado localmente sobre 1.2, sin publicación. Referencias SVG ausentes sustituidas por JPEG existentes. Caché actualizada.
 
-**Siguiente paso:** publicar paquete 1.3, comprobar enlaces, instalación y modo avión en Mac/iPhone; sustituir documento maestro en fuentes del proyecto y GitHub.
+**Rev. 1.3 · 14/12/2026:** portal 1.3 publicado y declarado estable tras las comprobaciones comunicadas por Eduardo. Se registran pruebas, mejoras estéticas no bloqueantes y protocolo de continuidad.
+
+**Siguiente paso:** sustituir el documento maestro en fuentes del proyecto y GitHub; añadir el apartado de continuidad a las instrucciones generales si aún no se ha hecho. Retomar ChordPath en su chat específico para diseñar el primer prototipo. No es necesario modificar el código del portal.
 
 **Ficha para futuras revisiones:** fecha y revisión documental; aplicación y versión; cambios confirmados; pruebas realizadas y pendientes; decisiones generales; errores abiertos; enlaces o referencia de entrega; siguiente paso.
 
