@@ -1,13 +1,4 @@
-# MusixLab
-
-Comprender la música a través de la interacción.
-
-Portal de acceso a [Fifther](https://edugogo66-arch.github.io/fifther/) y [FretTrainer](https://edugogo66-arch.github.io/frettrainer/). PWA independiente.
-
-Publicar todos los archivos en la raíz del repositorio `musixlab` mediante GitHub Pages. Para actualizar el portal, editar index.html y cambiar la versión de caché en sw.js.
-
-## Versión 1.2
-Icono original de FretTrainer y actualización de caché.
-
-## Versión 1.1
-Los enlaces externos se abren en otra pestaña sin sustituir el portal.
+# ChordPath 0.9 Beta
+Abre index.html. Conserva una copia JSON de tu biblioteca antes de actualizar. Para conservar IndexedDB usa el mismo origen web; abrir otra carpeta local puede no recuperar los datos.
+En Armonía > Análisis y exportación, activa selección múltiple y pulsa tres acordes. Elige cadencia y pulsa Crear y colorear cadencia. También puedes detectar relaciones y aceptar una hipótesis de tres acordes. Para asignar un color o grado individual, selecciona el acorde y usa Asignar funciones. Limpiar selección antes de cada grupo. Para relacionar tres llegadas, selecciona las tres y escribe I–IV–V en Relación global; se asignan también los grados globales. La franja global se puede ocultar. Eliminar una relación recalcula colores locales; las asignaciones manuales y grados globales se restablecen aparte. Las hipótesis no son validaciones teóricas definitivas.
+Publicación: subir los archivos a la misma ruta GitHub Pages; versión experimental, pendiente de pruebas reales. Véase CHANGELOG.md.
